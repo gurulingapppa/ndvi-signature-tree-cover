@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "kodagu_east",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "kodagu_east",
+    "description": "Western Ghats moist forest, coffee and cropland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.9582,
+       12.3324
+      ],
+      [
+       76.0582,
+       12.3324
+      ],
+      [
+       76.0582,
+       12.4324
+      ],
+      [
+       75.9582,
+       12.4324
+      ],
+      [
+       75.9582,
+       12.3324
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

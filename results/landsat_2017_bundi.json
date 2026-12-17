@@ -1,0 +1,27 @@
+{
+ "aoi": "bundi_forest",
+ "sensor": "landsat 8 (Planetary Computer), 16-day max NDVI",
+ "year": "2017-18",
+ "signatures": "Sentinel-2 2025-26 signatures of the same AOI, resampled 36 -> 22 steps",
+ "reference": "ESA WorldCover 2021 (4 years later)",
+ "results": {
+  "agri+forest": {
+   "tree_share": 0.615,
+   "OA": 0.5004,
+   "kappa": 0.1404,
+   "tree_IoU": 0.209,
+   "tree_precision": 0.2145,
+   "tree_recall": 0.8909,
+   "n": 123661
+  },
+  "+other": {
+   "tree_share": 0.114,
+   "OA": 0.8321,
+   "kappa": 0.2657,
+   "tree_IoU": 0.2198,
+   "tree_precision": 0.414,
+   "tree_recall": 0.3191,
+   "n": 123661
+  }
+ }
+}

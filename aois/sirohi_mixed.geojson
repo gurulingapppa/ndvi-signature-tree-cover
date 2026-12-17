@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "sirohi_mixed",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "sirohi_mixed",
+    "description": "Arid Rajasthan scrub and cropland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       72.9,
+       24.885
+      ],
+      [
+       73.0,
+       24.885
+      ],
+      [
+       73.0,
+       24.985
+      ],
+      [
+       72.9,
+       24.985
+      ],
+      [
+       72.9,
+       24.885
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

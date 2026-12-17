@@ -1,0 +1,370 @@
+{
+ "kodagu_east": [
+  {
+   "class": "agriculture",
+   "cluster": 0,
+   "pixels": 2891
+  },
+  {
+   "class": "agriculture",
+   "cluster": 1,
+   "pixels": 2357
+  },
+  {
+   "class": "agriculture",
+   "cluster": 2,
+   "pixels": 1322
+  },
+  {
+   "class": "agriculture",
+   "cluster": 3,
+   "pixels": 2818
+  },
+  {
+   "class": "agriculture",
+   "cluster": 4,
+   "pixels": 3971
+  },
+  {
+   "class": "agriculture",
+   "cluster": 5,
+   "pixels": 1142
+  },
+  {
+   "class": "forest",
+   "cluster": 0,
+   "pixels": 1657
+  },
+  {
+   "class": "forest",
+   "cluster": 1,
+   "pixels": 1195
+  },
+  {
+   "class": "forest",
+   "cluster": 2,
+   "pixels": 1627
+  },
+  {
+   "class": "forest",
+   "cluster": 3,
+   "pixels": 1186
+  },
+  {
+   "class": "forest",
+   "cluster": 4,
+   "pixels": 3098
+  },
+  {
+   "class": "forest",
+   "cluster": 5,
+   "pixels": 1712
+  },
+  {
+   "class": "other",
+   "cluster": 0,
+   "pixels": 794
+  },
+  {
+   "class": "other",
+   "cluster": 1,
+   "pixels": 751
+  },
+  {
+   "class": "other",
+   "cluster": 2,
+   "pixels": 924
+  },
+  {
+   "class": "other",
+   "cluster": 3,
+   "pixels": 1472
+  },
+  {
+   "class": "other",
+   "cluster": 4,
+   "pixels": 547
+  },
+  {
+   "class": "other",
+   "cluster": 5,
+   "pixels": 536
+  }
+ ],
+ "bundi_forest": [
+  {
+   "class": "agriculture",
+   "cluster": 0,
+   "pixels": 2908
+  },
+  {
+   "class": "agriculture",
+   "cluster": 1,
+   "pixels": 4278
+  },
+  {
+   "class": "agriculture",
+   "cluster": 2,
+   "pixels": 942
+  },
+  {
+   "class": "agriculture",
+   "cluster": 3,
+   "pixels": 2918
+  },
+  {
+   "class": "agriculture",
+   "cluster": 4,
+   "pixels": 311
+  },
+  {
+   "class": "agriculture",
+   "cluster": 5,
+   "pixels": 3789
+  },
+  {
+   "class": "forest",
+   "cluster": 0,
+   "pixels": 833
+  },
+  {
+   "class": "forest",
+   "cluster": 1,
+   "pixels": 1667
+  },
+  {
+   "class": "forest",
+   "cluster": 2,
+   "pixels": 362
+  },
+  {
+   "class": "forest",
+   "cluster": 3,
+   "pixels": 512
+  },
+  {
+   "class": "forest",
+   "cluster": 4,
+   "pixels": 160
+  },
+  {
+   "class": "forest",
+   "cluster": 5,
+   "pixels": 997
+  },
+  {
+   "class": "other",
+   "cluster": 0,
+   "pixels": 3102
+  },
+  {
+   "class": "other",
+   "cluster": 1,
+   "pixels": 485
+  },
+  {
+   "class": "other",
+   "cluster": 2,
+   "pixels": 967
+  },
+  {
+   "class": "other",
+   "cluster": 3,
+   "pixels": 1675
+  },
+  {
+   "class": "other",
+   "cluster": 4,
+   "pixels": 3734
+  },
+  {
+   "class": "other",
+   "cluster": 5,
+   "pixels": 360
+  }
+ ],
+ "hisar_mixed": [
+  {
+   "class": "agriculture",
+   "cluster": 0,
+   "pixels": 6692
+  },
+  {
+   "class": "agriculture",
+   "cluster": 1,
+   "pixels": 2160
+  },
+  {
+   "class": "agriculture",
+   "cluster": 2,
+   "pixels": 3962
+  },
+  {
+   "class": "agriculture",
+   "cluster": 3,
+   "pixels": 5211
+  },
+  {
+   "class": "agriculture",
+   "cluster": 4,
+   "pixels": 2781
+  },
+  {
+   "class": "agriculture",
+   "cluster": 5,
+   "pixels": 2469
+  },
+  {
+   "class": "forest",
+   "cluster": 0,
+   "pixels": 315
+  },
+  {
+   "class": "forest",
+   "cluster": 1,
+   "pixels": 194
+  },
+  {
+   "class": "forest",
+   "cluster": 2,
+   "pixels": 493
+  },
+  {
+   "class": "forest",
+   "cluster": 3,
+   "pixels": 313
+  },
+  {
+   "class": "forest",
+   "cluster": 4,
+   "pixels": 281
+  },
+  {
+   "class": "forest",
+   "cluster": 5,
+   "pixels": 122
+  },
+  {
+   "class": "other",
+   "cluster": 0,
+   "pixels": 590
+  },
+  {
+   "class": "other",
+   "cluster": 1,
+   "pixels": 802
+  },
+  {
+   "class": "other",
+   "cluster": 2,
+   "pixels": 425
+  },
+  {
+   "class": "other",
+   "cluster": 3,
+   "pixels": 696
+  },
+  {
+   "class": "other",
+   "cluster": 4,
+   "pixels": 1959
+  },
+  {
+   "class": "other",
+   "cluster": 5,
+   "pixels": 535
+  }
+ ],
+ "sirohi_mixed": [
+  {
+   "class": "agriculture",
+   "cluster": 0,
+   "pixels": 409
+  },
+  {
+   "class": "agriculture",
+   "cluster": 1,
+   "pixels": 305
+  },
+  {
+   "class": "agriculture",
+   "cluster": 2,
+   "pixels": 612
+  },
+  {
+   "class": "agriculture",
+   "cluster": 3,
+   "pixels": 304
+  },
+  {
+   "class": "agriculture",
+   "cluster": 4,
+   "pixels": 279
+  },
+  {
+   "class": "agriculture",
+   "cluster": 5,
+   "pixels": 61
+  },
+  {
+   "class": "forest",
+   "cluster": 0,
+   "pixels": 35
+  },
+  {
+   "class": "forest",
+   "cluster": 1,
+   "pixels": 277
+  },
+  {
+   "class": "forest",
+   "cluster": 2,
+   "pixels": 338
+  },
+  {
+   "class": "forest",
+   "cluster": 3,
+   "pixels": 102
+  },
+  {
+   "class": "forest",
+   "cluster": 4,
+   "pixels": 178
+  },
+  {
+   "class": "forest",
+   "cluster": 5,
+   "pixels": 357
+  },
+  {
+   "class": "other",
+   "cluster": 0,
+   "pixels": 6907
+  },
+  {
+   "class": "other",
+   "cluster": 1,
+   "pixels": 6316
+  },
+  {
+   "class": "other",
+   "cluster": 2,
+   "pixels": 1167
+  },
+  {
+   "class": "other",
+   "cluster": 3,
+   "pixels": 3354
+  },
+  {
+   "class": "other",
+   "cluster": 4,
+   "pixels": 2906
+  },
+  {
+   "class": "other",
+   "cluster": 5,
+   "pixels": 6093
+  }
+ ]
+}

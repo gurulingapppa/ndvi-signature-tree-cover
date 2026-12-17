@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "hisar_mixed",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "hisar_mixed",
+    "description": "Haryana irrigated cropland with scattered trees"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.715,
+       29.19
+      ],
+      [
+       75.815,
+       29.19
+      ],
+      [
+       75.815,
+       29.29
+      ],
+      [
+       75.715,
+       29.29
+      ],
+      [
+       75.715,
+       29.19
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

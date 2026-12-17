@@ -1,0 +1,40 @@
+{
+ "type": "FeatureCollection",
+ "name": "bundi_forest",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "bundi_forest",
+    "description": "Aravalli dry-deciduous forest and cropland"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       75.924,
+       25.49
+      ],
+      [
+       76.024,
+       25.49
+      ],
+      [
+       76.024,
+       25.59
+      ],
+      [
+       75.924,
+       25.59
+      ],
+      [
+       75.924,
+       25.49
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}
